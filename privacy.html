@@ -71,16 +71,14 @@
     <h2>2. Optional Live Sharing</h2>
     <p>
       Labora offers an optional Live Sharing feature that lets you share a private, expiring web link
-      on <code>share.getlabora.app</code> so family or a support partner can follow your contractions
-      in a browser.
+      so family or a support partner can follow your contractions in a browser.
     </p>
     <ul>
-      <li><strong>End-to-end encrypted:</strong> Your contraction summary is encrypted on your device
-      (AES-256-GCM) before upload. The decryption key stays in the URL fragment (<code>#...</code>),
-      which browsers do not send to our server, so we cannot read your shared updates.</li>
-      <li><strong>Temporary relay:</strong> Encrypted ciphertext is temporarily stored on
-      <strong>Cloudflare</strong> (Workers &amp; Durable Objects) and automatically deleted when your
-      chosen expiry (12, 24, or 48 hours) elapses or immediately when you tap Stop Sharing.</li>
+      <li><strong>End-to-end encrypted:</strong> Your shared contraction summary is encrypted on
+      your device before it leaves your phone, so only people with your private link can read it.</li>
+      <li><strong>Temporary by design:</strong> Shared updates are stored only temporarily while
+      your link is active, and are automatically deleted when your chosen expiry (12, 24, or 48
+      hours) elapses or immediately when you tap Stop Sharing.</li>
       <li><strong>No viewer tracking:</strong> The shared web page has no analytics, cookies, ads,
       or third-party scripts.</li>
     </ul>
